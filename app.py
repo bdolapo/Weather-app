@@ -5,7 +5,7 @@ st.set_page_config(page_title="Weather App", page_icon="⛅")
 
 st.title("🌤️ Simple Weather App")
 
-API_KEY = st.secrets["99ab8f9067386049e9fa1a8fb91558dd"]   # secret key stored safely
+API_KEY = st.secrets["OPENWEATHER_API_KEY"]   # secret key stored safely
 
 city = st.text_input("Enter a city name")
 
@@ -31,3 +31,4 @@ if st.button("Get Weather"):
             st.error("City not found! Try again.")
     else:
         st.warning("Please enter a city name.")
+
